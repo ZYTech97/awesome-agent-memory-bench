@@ -2,21 +2,22 @@
 
 [简体中文](README.zh-CN.md) · [Reported results](RESULTS.md) · [Evidence and methodology](SOURCES.md) · [Contributing](CONTRIBUTING.md)
 
-A source-backed guide to benchmarks for agent memory: what they measure, where to find the code and papers, and how memory systems have actually been evaluated.
+A list of benchmarks for agent memory.
 
-**Last reviewed: 2026-09-09.** This is a curated research catalog, not an exhaustive bibliography or a universal leaderboard. Results are reported by the cited authors or platforms; this project has not independently rerun them. A working link establishes availability, not experimental reproducibility.
+**Last reviewed: 2026-09-09.** Results are reported by the cited authors or platforms; this project has not independently rerun them. A working link establishes availability, not experimental reproducibility.
 
 ## Contents
 
-- [Choosing a benchmark](#choosing-a-benchmark)
-- [Conversation, facts, and temporal memory](#conversation-facts-and-temporal-memory)
-- [Personalization and implicit constraints](#personalization-and-implicit-constraints)
-- [Agent trajectories and environment knowledge](#agent-trajectories-and-environment-knowledge)
-- [Incremental learning and memory-guided action](#incremental-learning-and-memory-guided-action)
-- [Reliability and hallucinations](#reliability-and-hallucinations)
-- [Retrieval components](#retrieval-components)
-- [Evaluation platforms](#evaluation-platforms)
-- [Reading the results](#reading-the-results)
+- [Awesome Agent Memory Bench](#awesome-agent-memory-bench)
+  - [Contents](#contents)
+  - [Choosing a benchmark](#choosing-a-benchmark)
+  - [Conversation, facts, and temporal memory](#conversation-facts-and-temporal-memory)
+  - [Personalization and implicit constraints](#personalization-and-implicit-constraints)
+  - [Agent trajectories and environment knowledge](#agent-trajectories-and-environment-knowledge)
+  - [Incremental learning and memory-guided action](#incremental-learning-and-memory-guided-action)
+  - [Reliability and hallucinations](#reliability-and-hallucinations)
+  - [Retrieval components](#retrieval-components)
+  - [Evaluation platforms](#evaluation-platforms)
 
 ## Choosing a benchmark
 
@@ -93,19 +94,5 @@ Platforms package datasets, adapters, and evaluation rules. They are separate fr
 | --- | --- | --- |
 | **AML — Agent Memory Leaderboard** | [Website](https://agentmemoryleaderboard.ai/) · [Public repository](https://github.com/AML-memory/agent-memory-leaderboard) | Textual and coding memory evaluation. The public repository explicitly does **not** contain benchmark data or the production leaderboard service; the coding track is unreleased. Public scores must be tied to track and suite/pipeline version. No separately verified standalone platform paper is listed here. |
 | **AMB — Agent Memory Benchmark** | [Website](https://agentmemorybenchmark.ai/) · [Code](https://github.com/vectorize-io/agent-memory-benchmark) · [Public run API](https://agentmemorybenchmark.ai/api/results) | Maintained by Vectorize, which also develops Hindsight. [R13](RESULTS.md#r13-amb--platform-run-records) preserves selected run identifiers and scores. Local platform runs and externally reported results are different evidence categories. No separately verified standalone platform paper is listed here. |
-
-## Reading the results
-
-The [result ledger](RESULTS.md) links each system to its source and records the metric, setting, and evidence type. It includes positive and negative results; inclusion is not an endorsement.
-
-Before comparing two numbers, check:
-
-1. Dataset revision, subset, question count, and excluded categories.
-2. Writer, reader/action model, embedding/reranking model, and judge.
-3. Whether memory sees future queries, gold evidence, feedback, or a gold tool.
-4. Retrieval/context budget, state-reset rules, task ordering, and retries.
-5. Metric definition, averaging, seeds, latency, and construction cost.
-
-A paper’s best row is not necessarily the current best system. A missing result is not zero. Graphiti source code is not proof of a particular Zep service score. The repository publishes original summaries and limited factual result extracts; upstream code, datasets, and papers retain their own licenses.
 
 Contributions with primary evidence are welcome; see [CONTRIBUTING.md](CONTRIBUTING.md). Original documentation is licensed under [CC BY 4.0](LICENSE).
