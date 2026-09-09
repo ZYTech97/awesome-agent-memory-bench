@@ -1,0 +1,679 @@
+{
+  "review_date": "2026-09-09",
+  "method": "GET with redirects; local files and Markdown heading anchors; table column counts. No remote fragment or scientific validity validation.",
+  "files": [
+    "CONTRIBUTING.md",
+    "README.md",
+    "README.zh-CN.md",
+    "RESULTS.md",
+    "SOURCES.md"
+  ],
+  "local_link_count": 94,
+  "local_failures": [],
+  "table_failures": [],
+  "external_link_count": 108,
+  "external_failures": [],
+  "external": [
+    {
+      "url": "https://aclanthology.org/2024.acl-long.747/",
+      "http_status": 200,
+      "effective_url": "https://aclanthology.org/2024.acl-long.747/",
+      "status": "ok"
+    },
+    {
+      "url": "https://aclanthology.org/2026.acl-long.370.pdf",
+      "http_status": 200,
+      "effective_url": "https://aclanthology.org/2026.acl-long.370.pdf",
+      "status": "ok"
+    },
+    {
+      "url": "https://aclanthology.org/2026.acl-long.370/",
+      "http_status": 200,
+      "effective_url": "https://aclanthology.org/2026.acl-long.370/",
+      "status": "ok"
+    },
+    {
+      "url": "https://agentmemorybenchmark.ai/",
+      "http_status": 200,
+      "effective_url": "https://agentmemorybenchmark.ai/",
+      "status": "ok"
+    },
+    {
+      "url": "https://agentmemorybenchmark.ai/api/results",
+      "http_status": 200,
+      "effective_url": "https://agentmemorybenchmark.ai/api/results",
+      "status": "ok"
+    },
+    {
+      "url": "https://agentmemoryleaderboard.ai/",
+      "http_status": 200,
+      "effective_url": "https://agentmemoryleaderboard.ai/",
+      "status": "ok"
+    },
+    {
+      "url": "https://arxiv.org/abs/2410.10813",
+      "http_status": 200,
+      "effective_url": "https://arxiv.org/abs/2410.10813",
+      "status": "ok"
+    },
+    {
+      "url": "https://arxiv.org/abs/2502.09597",
+      "http_status": 200,
+      "effective_url": "https://arxiv.org/abs/2502.09597",
+      "status": "ok"
+    },
+    {
+      "url": "https://arxiv.org/abs/2502.13270",
+      "http_status": 200,
+      "effective_url": "https://arxiv.org/abs/2502.13270",
+      "status": "ok"
+    },
+    {
+      "url": "https://arxiv.org/abs/2504.14225",
+      "http_status": 200,
+      "effective_url": "https://arxiv.org/abs/2504.14225",
+      "status": "ok"
+    },
+    {
+      "url": "https://arxiv.org/abs/2506.21605",
+      "http_status": 200,
+      "effective_url": "https://arxiv.org/abs/2506.21605",
+      "status": "ok"
+    },
+    {
+      "url": "https://arxiv.org/abs/2507.05257",
+      "http_status": 200,
+      "effective_url": "https://arxiv.org/abs/2507.05257",
+      "status": "ok"
+    },
+    {
+      "url": "https://arxiv.org/abs/2510.17281",
+      "http_status": 200,
+      "effective_url": "https://arxiv.org/abs/2510.17281",
+      "status": "ok"
+    },
+    {
+      "url": "https://arxiv.org/abs/2510.27246",
+      "http_status": 200,
+      "effective_url": "https://arxiv.org/abs/2510.27246",
+      "status": "ok"
+    },
+    {
+      "url": "https://arxiv.org/abs/2511.03506",
+      "http_status": 200,
+      "effective_url": "https://arxiv.org/abs/2511.03506",
+      "status": "ok"
+    },
+    {
+      "url": "https://arxiv.org/abs/2511.10523",
+      "http_status": 200,
+      "effective_url": "https://arxiv.org/abs/2511.10523",
+      "status": "ok"
+    },
+    {
+      "url": "https://arxiv.org/abs/2512.06688",
+      "http_status": 200,
+      "effective_url": "https://arxiv.org/abs/2512.06688",
+      "status": "ok"
+    },
+    {
+      "url": "https://arxiv.org/abs/2602.10715",
+      "http_status": 200,
+      "effective_url": "https://arxiv.org/abs/2602.10715",
+      "status": "ok"
+    },
+    {
+      "url": "https://arxiv.org/abs/2602.16313",
+      "http_status": 200,
+      "effective_url": "https://arxiv.org/abs/2602.16313",
+      "status": "ok"
+    },
+    {
+      "url": "https://arxiv.org/abs/2602.22769",
+      "http_status": 200,
+      "effective_url": "https://arxiv.org/abs/2602.22769",
+      "status": "ok"
+    },
+    {
+      "url": "https://arxiv.org/abs/2603.12572",
+      "http_status": 200,
+      "effective_url": "https://arxiv.org/abs/2603.12572",
+      "status": "ok"
+    },
+    {
+      "url": "https://arxiv.org/abs/2605.12493",
+      "http_status": 200,
+      "effective_url": "https://arxiv.org/abs/2605.12493",
+      "status": "ok"
+    },
+    {
+      "url": "https://arxiv.org/abs/2605.18421",
+      "http_status": 200,
+      "effective_url": "https://arxiv.org/abs/2605.18421",
+      "status": "ok"
+    },
+    {
+      "url": "https://arxiv.org/abs/2606.14571",
+      "http_status": 200,
+      "effective_url": "https://arxiv.org/abs/2606.14571",
+      "status": "ok"
+    },
+    {
+      "url": "https://arxiv.org/abs/2608.21381",
+      "http_status": 200,
+      "effective_url": "https://arxiv.org/abs/2608.21381",
+      "status": "ok"
+    },
+    {
+      "url": "https://arxiv.org/html/2504.19413v1",
+      "http_status": 200,
+      "effective_url": "https://arxiv.org/html/2504.19413v1",
+      "status": "ok"
+    },
+    {
+      "url": "https://arxiv.org/html/2506.21605v1",
+      "http_status": 200,
+      "effective_url": "https://arxiv.org/html/2506.21605v1",
+      "status": "ok"
+    },
+    {
+      "url": "https://arxiv.org/html/2507.05257v3",
+      "http_status": 200,
+      "effective_url": "https://arxiv.org/html/2507.05257v3",
+      "status": "ok"
+    },
+    {
+      "url": "https://arxiv.org/html/2510.17281v1",
+      "http_status": 200,
+      "effective_url": "https://arxiv.org/html/2510.17281v1",
+      "status": "ok"
+    },
+    {
+      "url": "https://arxiv.org/html/2510.27246v2",
+      "http_status": 200,
+      "effective_url": "https://arxiv.org/html/2510.27246v2",
+      "status": "ok"
+    },
+    {
+      "url": "https://arxiv.org/html/2512.06688v1",
+      "http_status": 200,
+      "effective_url": "https://arxiv.org/html/2512.06688v1",
+      "status": "ok"
+    },
+    {
+      "url": "https://arxiv.org/html/2602.10715v1",
+      "http_status": 200,
+      "effective_url": "https://arxiv.org/html/2602.10715v1",
+      "status": "ok"
+    },
+    {
+      "url": "https://arxiv.org/html/2602.15313v2",
+      "http_status": 200,
+      "effective_url": "https://arxiv.org/html/2602.15313v2",
+      "status": "ok"
+    },
+    {
+      "url": "https://arxiv.org/html/2602.16313v1",
+      "http_status": 200,
+      "effective_url": "https://arxiv.org/html/2602.16313v1",
+      "status": "ok"
+    },
+    {
+      "url": "https://arxiv.org/html/2602.22769v1",
+      "http_status": 200,
+      "effective_url": "https://arxiv.org/html/2602.22769v1",
+      "status": "ok"
+    },
+    {
+      "url": "https://arxiv.org/html/2603.12572v1",
+      "http_status": 200,
+      "effective_url": "https://arxiv.org/html/2603.12572v1",
+      "status": "ok"
+    },
+    {
+      "url": "https://arxiv.org/html/2605.18421v1",
+      "http_status": 200,
+      "effective_url": "https://arxiv.org/html/2605.18421v1",
+      "status": "ok"
+    },
+    {
+      "url": "https://arxiv.org/html/2606.14571v2",
+      "http_status": 200,
+      "effective_url": "https://arxiv.org/html/2606.14571v2",
+      "status": "ok"
+    },
+    {
+      "url": "https://arxiv.org/html/2608.21381v1",
+      "http_status": 200,
+      "effective_url": "https://arxiv.org/html/2608.21381v1",
+      "status": "ok"
+    },
+    {
+      "url": "https://github.com/AMA-Bench/AMA-Bench",
+      "http_status": 200,
+      "effective_url": "https://github.com/AMA-Bench/AMA-Bench",
+      "status": "ok"
+    },
+    {
+      "url": "https://github.com/AMA-Bench/AMA-Hub",
+      "http_status": 200,
+      "effective_url": "https://github.com/AMA-Bench/AMA-Bench",
+      "status": "ok"
+    },
+    {
+      "url": "https://github.com/AML-memory/agent-memory-leaderboard",
+      "http_status": 200,
+      "effective_url": "https://github.com/AML-memory/agent-memory-leaderboard",
+      "status": "ok"
+    },
+    {
+      "url": "https://github.com/BAI-LAB/MemoryOS",
+      "http_status": 200,
+      "effective_url": "https://github.com/BAI-LAB/MemoryOS",
+      "status": "ok"
+    },
+    {
+      "url": "https://github.com/Cantaloupe-M/Mem2ActBench",
+      "http_status": 200,
+      "effective_url": "https://github.com/Cantaloupe-M/Mem2ActBench",
+      "status": "ok"
+    },
+    {
+      "url": "https://github.com/DSAIL-Memory/EvoMemBench",
+      "http_status": 200,
+      "effective_url": "https://github.com/DSAIL-Memory/EvoMemBench",
+      "status": "ok"
+    },
+    {
+      "url": "https://github.com/EverMind-AI/EverMemOS",
+      "http_status": 200,
+      "effective_url": "https://github.com/EverMind-AI/EverOS",
+      "status": "ok"
+    },
+    {
+      "url": "https://github.com/HUST-AI-HYZ/MemoryAgentBench",
+      "http_status": 200,
+      "effective_url": "https://github.com/HUST-AI-HYZ/MemoryAgentBench",
+      "status": "ok"
+    },
+    {
+      "url": "https://github.com/KaLM-Embedding/LMEB",
+      "http_status": 200,
+      "effective_url": "https://github.com/KaLM-Embedding/LMEB",
+      "status": "ok"
+    },
+    {
+      "url": "https://github.com/MemTensor/HaluMem",
+      "http_status": 200,
+      "effective_url": "https://github.com/MemTensor/HaluMem",
+      "status": "ok"
+    },
+    {
+      "url": "https://github.com/MemTensor/HaluMem/blob/718f16ff0c83413b1c86fa83fc13cc1a639871f9/README.md",
+      "http_status": 200,
+      "effective_url": "https://github.com/MemTensor/HaluMem/blob/718f16ff0c83413b1c86fa83fc13cc1a639871f9/README.md",
+      "status": "ok"
+    },
+    {
+      "url": "https://github.com/MemTensor/MemOS",
+      "http_status": 200,
+      "effective_url": "https://github.com/MemTensor/MemOS",
+      "status": "ok"
+    },
+    {
+      "url": "https://github.com/Mirix-AI/MIRIX",
+      "http_status": 200,
+      "effective_url": "https://github.com/Mirix-AI/MIRIX",
+      "status": "ok"
+    },
+    {
+      "url": "https://github.com/OSU-NLP-Group/HippoRAG",
+      "http_status": 200,
+      "effective_url": "https://github.com/OSU-NLP-Group/HippoRAG",
+      "status": "ok"
+    },
+    {
+      "url": "https://github.com/SalesforceAIResearch/ConvoMem",
+      "http_status": 200,
+      "effective_url": "https://github.com/SalesforceAIResearch/ConvoMem",
+      "status": "ok"
+    },
+    {
+      "url": "https://github.com/THUIR/MemoryBench",
+      "http_status": 200,
+      "effective_url": "https://github.com/THUIR/MemoryBench",
+      "status": "ok"
+    },
+    {
+      "url": "https://github.com/ViktorAxelsen/MemSkill",
+      "http_status": 200,
+      "effective_url": "https://github.com/ViktorAxelsen/MemSkill",
+      "status": "ok"
+    },
+    {
+      "url": "https://github.com/ZexueHe/MemoryArena",
+      "http_status": 200,
+      "effective_url": "https://github.com/ZexueHe/MemoryArena",
+      "status": "ok"
+    },
+    {
+      "url": "https://github.com/ZexueHe/MemoryArena/tree/main/memory",
+      "http_status": 200,
+      "effective_url": "https://github.com/ZexueHe/MemoryArena/tree/main/memory",
+      "status": "ok"
+    },
+    {
+      "url": "https://github.com/agiresearch/A-mem",
+      "http_status": 200,
+      "effective_url": "https://github.com/agiresearch/A-mem",
+      "status": "ok"
+    },
+    {
+      "url": "https://github.com/amazon-science/PrefEval",
+      "http_status": 200,
+      "effective_url": "https://github.com/amazon-science/PrefEval",
+      "status": "ok"
+    },
+    {
+      "url": "https://github.com/bowen-upenn/PersonaMem",
+      "http_status": 200,
+      "effective_url": "https://github.com/bowen-upenn/PersonaMem",
+      "status": "ok"
+    },
+    {
+      "url": "https://github.com/bowen-upenn/PersonaMem-v2",
+      "http_status": 200,
+      "effective_url": "https://github.com/bowen-upenn/PersonaMem-v2",
+      "status": "ok"
+    },
+    {
+      "url": "https://github.com/bowen-upenn/PersonaMem-v3",
+      "http_status": 200,
+      "effective_url": "https://github.com/bowen-upenn/PersonaMem-v3",
+      "status": "ok"
+    },
+    {
+      "url": "https://github.com/danny911kr/REALTALK",
+      "http_status": 200,
+      "effective_url": "https://github.com/danny911kr/REALTALK",
+      "status": "ok"
+    },
+    {
+      "url": "https://github.com/getzep/graphiti",
+      "http_status": 200,
+      "effective_url": "https://github.com/getzep/graphiti",
+      "status": "ok"
+    },
+    {
+      "url": "https://github.com/nuster1128/MemEngine",
+      "http_status": 200,
+      "effective_url": "https://github.com/nuster1128/MemEngine",
+      "status": "ok",
+      "note": "Corrected URL separately rechecked after first pass."
+    },
+    {
+      "url": "https://github.com/import-myself/Membench",
+      "http_status": 200,
+      "effective_url": "https://github.com/import-myself/Membench",
+      "status": "ok"
+    },
+    {
+      "url": "https://github.com/joonspk-research/generative_agents",
+      "http_status": 200,
+      "effective_url": "https://github.com/joonspk-research/generative_agents",
+      "status": "ok"
+    },
+    {
+      "url": "https://github.com/landian60/StreamMemBench",
+      "http_status": 200,
+      "effective_url": "https://github.com/landian60/StreamMemBench",
+      "status": "ok"
+    },
+    {
+      "url": "https://github.com/langchain-ai/langmem",
+      "http_status": 200,
+      "effective_url": "https://github.com/langchain-ai/langmem",
+      "status": "ok"
+    },
+    {
+      "url": "https://github.com/letta-ai/letta",
+      "http_status": 200,
+      "effective_url": "https://github.com/letta-ai/letta",
+      "status": "ok"
+    },
+    {
+      "url": "https://github.com/mem0ai/mem0",
+      "http_status": 200,
+      "effective_url": "https://github.com/mem0ai/mem0",
+      "status": "ok"
+    },
+    {
+      "url": "https://github.com/memodb-io/memobase",
+      "http_status": 200,
+      "effective_url": "https://github.com/memodb-io/memobase",
+      "status": "ok"
+    },
+    {
+      "url": "https://github.com/microsoft/Mnemis",
+      "http_status": 200,
+      "effective_url": "https://github.com/microsoft/Mnemis",
+      "status": "ok"
+    },
+    {
+      "url": "https://github.com/microsoft/SeCom",
+      "http_status": 200,
+      "effective_url": "https://github.com/microsoft/SeCom",
+      "status": "ok"
+    },
+    {
+      "url": "https://github.com/microsoft/graphrag",
+      "http_status": 200,
+      "effective_url": "https://github.com/microsoft/graphrag",
+      "status": "ok"
+    },
+    {
+      "url": "https://github.com/mohammadtavakoli78/BEAM",
+      "http_status": 200,
+      "effective_url": "https://github.com/mohammadtavakoli78/BEAM",
+      "status": "ok"
+    },
+    {
+      "url": "https://github.com/qhjqhj00/MemoRAG",
+      "http_status": 200,
+      "effective_url": "https://github.com/qhjqhj00/MemoRAG",
+      "status": "ok"
+    },
+    {
+      "url": "https://github.com/snap-research/locomo",
+      "http_status": 200,
+      "effective_url": "https://github.com/snap-research/locomo",
+      "status": "ok"
+    },
+    {
+      "url": "https://github.com/supermemoryai/supermemory",
+      "http_status": 200,
+      "effective_url": "https://github.com/supermemoryai/supermemory",
+      "status": "ok"
+    },
+    {
+      "url": "https://github.com/topoteretes/cognee",
+      "http_status": 200,
+      "effective_url": "https://github.com/topoteretes/cognee",
+      "status": "ok"
+    },
+    {
+      "url": "https://github.com/vectorize-io/agent-memory-benchmark",
+      "http_status": 200,
+      "effective_url": "https://github.com/vectorize-io/agent-memory-benchmark",
+      "status": "ok"
+    },
+    {
+      "url": "https://github.com/vectorize-io/hindsight",
+      "http_status": 200,
+      "effective_url": "https://github.com/vectorize-io/hindsight",
+      "status": "ok"
+    },
+    {
+      "url": "https://github.com/xiaowu0162/LongMemEval",
+      "http_status": 200,
+      "effective_url": "https://github.com/xiaowu0162/LongMemEval",
+      "status": "ok"
+    },
+    {
+      "url": "https://github.com/xiaowu0162/LongMemEval-V2",
+      "http_status": 200,
+      "effective_url": "https://github.com/xiaowu0162/LongMemEval-V2",
+      "status": "ok"
+    },
+    {
+      "url": "https://github.com/xjtuleeyf/Locomo-Plus",
+      "http_status": 200,
+      "effective_url": "https://github.com/xjtuleeyf/Locomo-Plus",
+      "status": "ok"
+    },
+    {
+      "url": "https://github.com/zhongwanjun/MemoryBank-SiliconFriend",
+      "http_status": 200,
+      "effective_url": "https://github.com/zhongwanjun/MemoryBank-SiliconFriend",
+      "status": "ok"
+    },
+    {
+      "url": "https://huggingface.co/BAAI/bge-m3",
+      "http_status": 200,
+      "effective_url": "https://huggingface.co/BAAI/bge-m3",
+      "status": "ok"
+    },
+    {
+      "url": "https://huggingface.co/Qwen/Qwen3-Embedding-8B",
+      "http_status": 200,
+      "effective_url": "https://huggingface.co/Qwen/Qwen3-Embedding-8B",
+      "status": "ok"
+    },
+    {
+      "url": "https://huggingface.co/datasets/AMA-bench/AMA-bench",
+      "http_status": 200,
+      "effective_url": "https://huggingface.co/datasets/AMA-bench/AMA-bench",
+      "status": "ok"
+    },
+    {
+      "url": "https://huggingface.co/datasets/IAAR-Shanghai/HaluMem",
+      "http_status": 200,
+      "effective_url": "https://huggingface.co/datasets/IAAR-Shanghai/HaluMem",
+      "status": "ok"
+    },
+    {
+      "url": "https://huggingface.co/datasets/KaLM-Embedding/LMEB",
+      "http_status": 200,
+      "effective_url": "https://huggingface.co/datasets/KaLM-Embedding/LMEB",
+      "status": "ok"
+    },
+    {
+      "url": "https://huggingface.co/datasets/Mohammadta/BEAM",
+      "http_status": 200,
+      "effective_url": "https://huggingface.co/datasets/Mohammadta/BEAM",
+      "status": "ok"
+    },
+    {
+      "url": "https://huggingface.co/datasets/Mohammadta/BEAM-10M",
+      "http_status": 200,
+      "effective_url": "https://huggingface.co/datasets/Mohammadta/BEAM-10M",
+      "status": "ok"
+    },
+    {
+      "url": "https://huggingface.co/datasets/Salesforce/ConvoMem",
+      "http_status": 200,
+      "effective_url": "https://huggingface.co/datasets/Salesforce/ConvoMem",
+      "status": "ok"
+    },
+    {
+      "url": "https://huggingface.co/datasets/THUIR/MemoryBench",
+      "http_status": 200,
+      "effective_url": "https://huggingface.co/datasets/THUIR/MemoryBench",
+      "status": "ok"
+    },
+    {
+      "url": "https://huggingface.co/datasets/THUIR/MemoryBench-Results",
+      "http_status": 200,
+      "effective_url": "https://huggingface.co/datasets/THUIR/MemoryBench-Results",
+      "status": "ok"
+    },
+    {
+      "url": "https://huggingface.co/datasets/ai-hyz/MemoryAgentBench",
+      "http_status": 200,
+      "effective_url": "https://huggingface.co/datasets/ai-hyz/MemoryAgentBench",
+      "status": "ok"
+    },
+    {
+      "url": "https://huggingface.co/datasets/bowen-upenn/PersonaMem",
+      "http_status": 200,
+      "effective_url": "https://huggingface.co/datasets/bowen-upenn/PersonaMem-v1",
+      "status": "ok"
+    },
+    {
+      "url": "https://huggingface.co/datasets/bowen-upenn/PersonaMem-v2",
+      "http_status": 200,
+      "effective_url": "https://huggingface.co/datasets/bowen-upenn/PersonaMem-v2",
+      "status": "ok"
+    },
+    {
+      "url": "https://huggingface.co/datasets/bowen-upenn/PersonaMem-v3",
+      "http_status": 200,
+      "effective_url": "https://huggingface.co/datasets/bowen-upenn/PersonaMem-v3",
+      "status": "ok"
+    },
+    {
+      "url": "https://huggingface.co/datasets/xiaowu0162/longmemeval-cleaned",
+      "http_status": 200,
+      "effective_url": "https://huggingface.co/datasets/xiaowu0162/longmemeval-cleaned",
+      "status": "ok"
+    },
+    {
+      "url": "https://huggingface.co/datasets/xiaowu0162/longmemeval-v2",
+      "http_status": 200,
+      "effective_url": "https://huggingface.co/datasets/xiaowu0162/longmemeval-v2",
+      "status": "ok"
+    },
+    {
+      "url": "https://huggingface.co/nvidia/NV-Embed-v2",
+      "http_status": 200,
+      "effective_url": "https://huggingface.co/nvidia/NV-Embed-v2",
+      "status": "ok"
+    },
+    {
+      "url": "https://memoryarena.github.io/",
+      "http_status": 200,
+      "effective_url": "https://memoryarena.github.io/",
+      "status": "ok"
+    },
+    {
+      "url": "https://prefeval.github.io/",
+      "http_status": 200,
+      "effective_url": "https://prefeval.github.io/",
+      "status": "ok"
+    },
+    {
+      "url": "https://www.getzep.com/",
+      "http_status": 200,
+      "effective_url": "https://www.getzep.com/",
+      "status": "ok"
+    },
+    {
+      "url": "https://xiaowu0162.github.io/longmemeval-v2/agentrunbook-c-v2/",
+      "http_status": 200,
+      "effective_url": "https://xiaowu0162.github.io/longmemeval-v2/agentrunbook-c-v2/",
+      "status": "ok"
+    }
+  ],
+  "local_follow_up": {
+    "method": "Rechecked all local Markdown destinations and heading anchors after evidence artifacts were created.",
+    "checked_links": 94,
+    "failures": 0
+  },
+  "summary": {
+    "external_links": 108,
+    "external_failures": 0,
+    "local_links": 94,
+    "local_failures": 0,
+    "table_failures": 0
+  }
+}

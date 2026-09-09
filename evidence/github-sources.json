@@ -1,0 +1,379 @@
+{
+  "review_date": "2026-09-09",
+  "scope": "Repository metadata and HEAD revisions at review time, not historical evaluated system commits.",
+  "amb_snapshot_sha256": "8b30b7722b875e7412d50427fdd869fa30ad66ee157795fc674817047c303085",
+  "records": [
+    {
+      "requested": "AMA-Bench/AMA-Bench",
+      "repository": "AMA-Bench/AMA-Bench",
+      "url": "https://github.com/AMA-Bench/AMA-Bench",
+      "default_branch": "main",
+      "commit": "ddfd319e0be33424288c13806f1eafc63e625b59",
+      "status": "verified"
+    },
+    {
+      "requested": "AMA-Bench/AMA-Hub",
+      "repository": "AMA-Bench/AMA-Bench",
+      "url": "https://github.com/AMA-Bench/AMA-Bench",
+      "default_branch": "main",
+      "commit": "ddfd319e0be33424288c13806f1eafc63e625b59",
+      "status": "verified"
+    },
+    {
+      "requested": "AML-memory/agent-memory-leaderboard",
+      "repository": "AML-memory/agent-memory-leaderboard",
+      "url": "https://github.com/AML-memory/agent-memory-leaderboard",
+      "default_branch": "main",
+      "commit": "1b8142bfe0f20f1c5218d6b554aa0012de34e504",
+      "status": "verified"
+    },
+    {
+      "requested": "BAI-LAB/MemoryOS",
+      "repository": "BAI-LAB/MemoryOS",
+      "url": "https://github.com/BAI-LAB/MemoryOS",
+      "default_branch": "main",
+      "commit": "587ed7755c7aed179965792830ff1b5ad9a6fa92",
+      "status": "verified"
+    },
+    {
+      "requested": "Cantaloupe-M/Mem2ActBench",
+      "repository": "Cantaloupe-M/Mem2ActBench",
+      "url": "https://github.com/Cantaloupe-M/Mem2ActBench",
+      "default_branch": "main",
+      "commit": "b00726940b5abbe9bd324bdd7a2cb272f5c62a29",
+      "status": "verified"
+    },
+    {
+      "requested": "DSAIL-Memory/EvoMemBench",
+      "repository": "DSAIL-Memory/EvoMemBench",
+      "url": "https://github.com/DSAIL-Memory/EvoMemBench",
+      "default_branch": "main",
+      "commit": "aa4cea8fd936b76b2d3591d3ef897030617dc43a",
+      "status": "verified"
+    },
+    {
+      "requested": "EverMind-AI/EverMemOS",
+      "repository": "EverMind-AI/EverOS",
+      "url": "https://github.com/EverMind-AI/EverOS",
+      "default_branch": "main",
+      "commit": "5076683ab88d714390573d8f88ff3c470e51129a",
+      "status": "verified"
+    },
+    {
+      "requested": "HUST-AI-HYZ/MemoryAgentBench",
+      "repository": "HUST-AI-HYZ/MemoryAgentBench",
+      "url": "https://github.com/HUST-AI-HYZ/MemoryAgentBench",
+      "default_branch": "main",
+      "commit": "fe1735de8cf8b9908e1e3d3b5612afc815698062",
+      "status": "verified"
+    },
+    {
+      "requested": "KaLM-Embedding/LMEB",
+      "repository": "KaLM-Embedding/LMEB",
+      "url": "https://github.com/KaLM-Embedding/LMEB",
+      "default_branch": "main",
+      "commit": "a02ae842598183ed162fc90c58ffaae5eec89f12",
+      "status": "verified"
+    },
+    {
+      "requested": "MemTensor/HaluMem",
+      "repository": "MemTensor/HaluMem",
+      "url": "https://github.com/MemTensor/HaluMem",
+      "default_branch": "main",
+      "commit": "718f16ff0c83413b1c86fa83fc13cc1a639871f9",
+      "status": "verified"
+    },
+    {
+      "requested": "MemTensor/MemOS",
+      "repository": "MemTensor/MemOS",
+      "url": "https://github.com/MemTensor/MemOS",
+      "default_branch": "main",
+      "commit": "de8069428a9247bfa7a3d35f59a9b39fa8f231d2",
+      "status": "verified"
+    },
+    {
+      "requested": "Mirix-AI/MIRIX",
+      "repository": "Mirix-AI/MIRIX",
+      "url": "https://github.com/Mirix-AI/MIRIX",
+      "default_branch": "main",
+      "commit": "8cb06a62bbb7c478beb33dd4f2815696a72df482",
+      "status": "verified"
+    },
+    {
+      "requested": "OSU-NLP-Group/HippoRAG",
+      "repository": "OSU-NLP-Group/HippoRAG",
+      "url": "https://github.com/OSU-NLP-Group/HippoRAG",
+      "default_branch": "main",
+      "commit": "1438aba3fc44ff10573e5a5e1e7cc3c7f9794aff",
+      "status": "verified"
+    },
+    {
+      "requested": "SalesforceAIResearch/ConvoMem",
+      "repository": "SalesforceAIResearch/ConvoMem",
+      "url": "https://github.com/SalesforceAIResearch/ConvoMem",
+      "default_branch": "main",
+      "commit": "624f582ecf0d336ae1d4539d19186089800774b1",
+      "status": "verified"
+    },
+    {
+      "requested": "THUIR/MemoryBench",
+      "repository": "THUIR/MemoryBench",
+      "url": "https://github.com/THUIR/MemoryBench",
+      "default_branch": "main",
+      "commit": "2d68f2b9e860cbcd42c2b9f24986b037ff175818",
+      "status": "verified"
+    },
+    {
+      "requested": "ViktorAxelsen/MemSkill",
+      "repository": "ViktorAxelsen/MemSkill",
+      "url": "https://github.com/ViktorAxelsen/MemSkill",
+      "default_branch": "main",
+      "commit": "9907c35f8cc71684d06a1f00e0b9c5c4a7b12c4c",
+      "status": "verified"
+    },
+    {
+      "requested": "ZexueHe/MemoryArena",
+      "repository": "ZexueHe/MemoryArena",
+      "url": "https://github.com/ZexueHe/MemoryArena",
+      "default_branch": "main",
+      "commit": "6cd9de14b71915e39ac742a20dc33785e14b6aab",
+      "status": "verified"
+    },
+    {
+      "requested": "agiresearch/A-mem",
+      "repository": "agiresearch/A-mem",
+      "url": "https://github.com/agiresearch/A-mem",
+      "default_branch": "main",
+      "commit": "ceffb860f0712bbae97b184d440df62bc910ca8d",
+      "status": "verified"
+    },
+    {
+      "requested": "amazon-science/PrefEval",
+      "repository": "amazon-science/PrefEval",
+      "url": "https://github.com/amazon-science/PrefEval",
+      "default_branch": "main",
+      "commit": "50795054b5ff5f418d2b768a331d71e480f93331",
+      "status": "verified"
+    },
+    {
+      "requested": "bowen-upenn/PersonaMem",
+      "repository": "bowen-upenn/PersonaMem",
+      "url": "https://github.com/bowen-upenn/PersonaMem",
+      "default_branch": "main",
+      "commit": "d07e6ade22e85e0e5d562247323a9c3e07553226",
+      "status": "verified"
+    },
+    {
+      "requested": "bowen-upenn/PersonaMem-v2",
+      "repository": "bowen-upenn/PersonaMem-v2",
+      "url": "https://github.com/bowen-upenn/PersonaMem-v2",
+      "default_branch": "main",
+      "commit": "d29d91d016add354e459dfeb0d24af08bc402e2a",
+      "status": "verified"
+    },
+    {
+      "requested": "bowen-upenn/PersonaMem-v3",
+      "repository": "bowen-upenn/PersonaMem-v3",
+      "url": "https://github.com/bowen-upenn/PersonaMem-v3",
+      "default_branch": "main",
+      "commit": "ad80a3b1b322129fb0585ead33b129a87bb4e387",
+      "status": "verified"
+    },
+    {
+      "requested": "danny911kr/REALTALK",
+      "repository": "danny911kr/REALTALK",
+      "url": "https://github.com/danny911kr/REALTALK",
+      "default_branch": "main",
+      "commit": "b903e06a9770bf4e5fe9018c3e132889666d3b4a",
+      "status": "verified"
+    },
+    {
+      "requested": "getzep/graphiti",
+      "repository": "getzep/graphiti",
+      "url": "https://github.com/getzep/graphiti",
+      "default_branch": "main",
+      "commit": "eaa4128681bc53487138a4bbc22d58336ebe70d2",
+      "status": "verified"
+    },
+    {
+      "requested": "nuster1128/MemEngine",
+      "repository": "nuster1128/MemEngine",
+      "url": "https://github.com/nuster1128/MemEngine",
+      "default_branch": "master",
+      "commit": "67e779ee97599304815a0a820ca7e2e7c8ac18ea",
+      "status": "verified"
+    },
+    {
+      "requested": "import-myself/Membench",
+      "repository": "import-myself/Membench",
+      "url": "https://github.com/import-myself/Membench",
+      "default_branch": "main",
+      "commit": "f66d8d1028d3f68627d00f77a967b93fbb8694b6",
+      "status": "verified"
+    },
+    {
+      "requested": "joonspk-research/generative_agents",
+      "repository": "joonspk-research/generative_agents",
+      "url": "https://github.com/joonspk-research/generative_agents",
+      "default_branch": "main",
+      "commit": "fe05a71d3e4ed7d10bf68aa4eda6dd995ec070f4",
+      "status": "verified"
+    },
+    {
+      "requested": "landian60/StreamMemBench",
+      "repository": "landian60/StreamMemBench",
+      "url": "https://github.com/landian60/StreamMemBench",
+      "default_branch": "master",
+      "commit": "b32965525da5f982599af9794954c616ddeb34ff",
+      "status": "verified"
+    },
+    {
+      "requested": "langchain-ai/langmem",
+      "repository": "langchain-ai/langmem",
+      "url": "https://github.com/langchain-ai/langmem",
+      "default_branch": "main",
+      "commit": "f8c7ebd6110c124a36995dab645a8cb0eb0b8210",
+      "status": "verified"
+    },
+    {
+      "requested": "letta-ai/letta",
+      "repository": "letta-ai/letta",
+      "url": "https://github.com/letta-ai/letta",
+      "default_branch": "main",
+      "commit": "4511fa0bc91f68fbab32b91f694617271ea9012b",
+      "status": "verified"
+    },
+    {
+      "requested": "mem0ai/mem0",
+      "repository": "mem0ai/mem0",
+      "url": "https://github.com/mem0ai/mem0",
+      "default_branch": "main",
+      "commit": "02f7a9b2c4fe38dedb96631e48c85c74ad58b605",
+      "status": "verified"
+    },
+    {
+      "requested": "memodb-io/memobase",
+      "repository": "memodb-io/memobase",
+      "url": "https://github.com/memodb-io/memobase",
+      "default_branch": "main",
+      "commit": "358c16bbc6d687937d79bc2f984a11c3be8da901",
+      "status": "verified"
+    },
+    {
+      "requested": "microsoft/Mnemis",
+      "repository": "microsoft/Mnemis",
+      "url": "https://github.com/microsoft/Mnemis",
+      "default_branch": "main",
+      "commit": "4552fed19bc0cde7b990a6ceb0365cd75b1b3453",
+      "status": "verified"
+    },
+    {
+      "requested": "microsoft/SeCom",
+      "repository": "microsoft/SeCom",
+      "url": "https://github.com/microsoft/SeCom",
+      "default_branch": "main",
+      "commit": "1738e563b5dc7c51df762247e3d0379f1132ad23",
+      "status": "verified"
+    },
+    {
+      "requested": "microsoft/graphrag",
+      "repository": "microsoft/graphrag",
+      "url": "https://github.com/microsoft/graphrag",
+      "default_branch": "main",
+      "commit": "f40e9a26ce62ba0b3fef8837d24aafdcc6e6c704",
+      "status": "verified"
+    },
+    {
+      "requested": "mohammadtavakoli78/BEAM",
+      "repository": "mohammadtavakoli78/BEAM",
+      "url": "https://github.com/mohammadtavakoli78/BEAM",
+      "default_branch": "main",
+      "commit": "b2da22eac88bb0874c64665f13457eb99835774a",
+      "status": "verified"
+    },
+    {
+      "requested": "qhjqhj00/MemoRAG",
+      "repository": "qhjqhj00/MemoRAG",
+      "url": "https://github.com/qhjqhj00/MemoRAG",
+      "default_branch": "main",
+      "commit": "7c23dfa855289a2a99fe72c98e024105196ce01e",
+      "status": "verified"
+    },
+    {
+      "requested": "snap-research/locomo",
+      "repository": "snap-research/locomo",
+      "url": "https://github.com/snap-research/locomo",
+      "default_branch": "main",
+      "commit": "3eb6f2c585f5e1699204e3c3bdf7adc5c28cb376",
+      "status": "verified"
+    },
+    {
+      "requested": "supermemoryai/supermemory",
+      "repository": "supermemoryai/supermemory",
+      "url": "https://github.com/supermemoryai/supermemory",
+      "default_branch": "main",
+      "commit": "5258cb74c895c5297fbfff594935741aeb14a915",
+      "status": "verified"
+    },
+    {
+      "requested": "topoteretes/cognee",
+      "repository": "topoteretes/cognee",
+      "url": "https://github.com/topoteretes/cognee",
+      "default_branch": "main",
+      "commit": "e93a4f0c76e6af27142c25189f14c200e1749d51",
+      "status": "verified"
+    },
+    {
+      "requested": "vectorize-io/agent-memory-benchmark",
+      "repository": "vectorize-io/agent-memory-benchmark",
+      "url": "https://github.com/vectorize-io/agent-memory-benchmark",
+      "default_branch": "main",
+      "commit": "347f551b1014d8f8d5fab9eb38175f457a6ed195",
+      "status": "verified"
+    },
+    {
+      "requested": "vectorize-io/hindsight",
+      "repository": "vectorize-io/hindsight",
+      "url": "https://github.com/vectorize-io/hindsight",
+      "default_branch": "main",
+      "commit": "d2120b88b8cd9d3111fbd41da4f9abd2c0717c07",
+      "status": "verified"
+    },
+    {
+      "requested": "xiaowu0162/LongMemEval",
+      "repository": "xiaowu0162/LongMemEval",
+      "url": "https://github.com/xiaowu0162/LongMemEval",
+      "default_branch": "main",
+      "commit": "9e0b455f4ef0e2ab8f2e582289761153549043fc",
+      "status": "verified"
+    },
+    {
+      "requested": "xiaowu0162/LongMemEval-V2",
+      "repository": "xiaowu0162/LongMemEval-V2",
+      "url": "https://github.com/xiaowu0162/LongMemEval-V2",
+      "default_branch": "main",
+      "commit": "2cc8c540bdb87fe6761629b585e727e1c4704520",
+      "status": "verified"
+    },
+    {
+      "requested": "xjtuleeyf/Locomo-Plus",
+      "repository": "xjtuleeyf/Locomo-Plus",
+      "url": "https://github.com/xjtuleeyf/Locomo-Plus",
+      "default_branch": "main",
+      "commit": "059f4e3d38f7f1f96765e8e2cb7de3097551bffb",
+      "status": "verified"
+    },
+    {
+      "requested": "zhongwanjun/MemoryBank-SiliconFriend",
+      "repository": "zhongwanjun/MemoryBank-SiliconFriend",
+      "url": "https://github.com/zhongwanjun/MemoryBank-SiliconFriend",
+      "default_branch": "main",
+      "commit": "cf61c4196e4cfdb0f2b7a0316249fa40312dc3a9",
+      "status": "verified"
+    }
+  ],
+  "review_notes": [
+    "The initially incorrect MemEngine repository URL was corrected after a 404 and verified through its official project.",
+    "EverMind-AI/EverMemOS redirects to EverMind-AI/EverOS; historical method naming is preserved in result tables."
+  ]
+}
