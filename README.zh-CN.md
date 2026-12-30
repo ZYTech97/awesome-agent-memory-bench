@@ -94,5 +94,6 @@ Agent Memory 基准测试集列表集合。
 | --- | --- | --- |
 | **AML：Agent Memory Leaderboard** | [网站](https://agentmemoryleaderboard.ai/) · [公开仓库](https://github.com/AML-memory/agent-memory-leaderboard) | 包括文本和代码记忆评测。公开仓库明确不含 benchmark 数据及生产榜单服务，代码赛道尚未公开。分数需要绑定赛道、套件和评测器版本；本目录未列出经单独核实的平台论文。 |
 | **AMB：Agent Memory Benchmark** | [网站](https://agentmemorybenchmark.ai/) · [代码](https://github.com/vectorize-io/agent-memory-benchmark) · [公开运行接口](https://agentmemorybenchmark.ai/api/results) | 由同时开发 Hindsight 的 Vectorize 维护。[R13](RESULTS.md#r13-amb--platform-run-records)保留所引用运行的标识和成绩。平台自己的运行与外部投稿成绩是不同证据类别；本目录未列出经单独核实的平台论文。 |
+| **Agent Memory Testbench** | [代码](https://github.com/xmpuspus/agent-memory-testbench) · [回放说明](https://github.com/xmpuspus/agent-memory-testbench/blob/cae2e784154210b8a4ed38b1c380cb21311303e8/docs/dated-replay.md) | 离线回放 24 个专门编写的用例，检查智能体在指定截止时间前可使用哪些记录。回放核查判定及来源轮次，并分别报告 BM25 的会话级与轮次级命中。用例只检查带日期的记忆检索行为，不衡量实际使用中的准确率，也不做系统排名。 |
 
 欢迎依据[贡献指南](CONTRIBUTING.md)提交有原始证据的补充或修正。原创文档采用 [CC BY 4.0](LICENSE)。
